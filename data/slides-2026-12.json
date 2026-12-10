@@ -70,7 +70,7 @@
     },
     {
       "type": "youtube",
-      "url": "https://www.youtube.com/embed/wPW0mEhgY4M",
+      "url": "https://www.youtube.com/embed/7p5LxFdc-Qg",
       "title": "Tesla Unveils INSANELY EXTRAORDINARY FLYING ROADSTER",
       "icon": "🚀",
       "slug": "tesla-flying-roadster"
@@ -120,9 +120,38 @@
     {
       "type": "youtube",
       "url": "https://www.youtube.com/embed/41ZO8_1EAZk",
-      "title": "This 300€ jacket has one Massive problem",
+      "title": "This 300€ jacket has one Massive problem (🙌 Jeroen)",
       "icon": "🍷",
       "slug": "yura-zai-wine-jacket"
+    },
+    {
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/xjRj698SidM",
+      "title": "Prijsvraag",
+      "icon": "🔊",
+      "content": "Dit is R2-D2. Nederlandse onderzoekers ontdekten dat een vogel, die je hier gewoon in je tuin kunt zien rond vliegen, R2D2 verrassend goed kan nadoen.\n\n**Welke vogel zoeken we?**",
+      "slug": "prijsvraag-r2-d2"
+    },
+    {
+      "type": "paragraph",
+      "title": "Prijsvraag",
+      "icon": "🐦",
+      "content": "**Welke vogel kan R2-D2 nadoen?**\n\n- **A. Merel**\n- **B. Roodborstje**\n- **C. Ekster**\n- **D. Spreeuw**\n- **E. Zanglijster**\n- **F. Kauw**\n- **G. Gaai**\n- **H. Koolmees**\n- **I. Boomklever**\n- **J. Winterkoning**\n- **K. Vink**\n- **L. Pimpelmees**\n\nIedereen schrijft tegelijk één letter op. **Meerdere mensen mogen dezelfde vogel kiezen.**",
+      "slug": "prijsvraag-opties"
+    },
+    {
+      "type": "paragraph",
+      "title": "Prijsvraag",
+      "icon": "🏆",
+      "content": "**Beslissende vraag**\n\nJullie hebben de juiste vogel. Maar hoe krijgt de vogel het voor elkaar?",
+      "slug": "prijsvraag-beslissende-vraag"
+    },
+    {
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/ypqyeQt_cPE",
+      "title": "R2D2 and Starling Bird",
+      "icon": "🐦",
+      "slug": "prijsvraag-antwoord"
     }
   ]
 }
