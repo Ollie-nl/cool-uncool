@@ -96,6 +96,8 @@ YouTube-video's worden via `youtube-nocookie.com` ingesloten met zichtbare bedie
 
 Met `content` kun je Markdown-tekst boven de videospeler tonen, bijvoorbeeld een quizvraag of afspeelinstructie.
 
+Een `paragraph`-slide kan ook een `options`-array bevatten met per antwoord een `letter` en `label`. De antwoorden verschijnen onder de tekst in twee kolommen, met een vaste ruimte voor de letter en een links uitgelijnde naam. Op smalle schermen wordt dit één kolom.
+
 ### Nieuwe maand toevoegen
 
 1. Maak `public/data/slides-YYYY-MM.json` en voeg eventuele afbeeldingen toe aan `public/images/`.

@@ -132,6 +132,20 @@ const Slide = ({ slide, isActive }) => {
           >
             {slide.content}
           </ReactMarkdown>
+          {slide.options?.length > 0 && (
+            <ul
+              className="answer-options"
+              aria-label="Antwoordopties"
+              style={{ '--answer-rows': Math.ceil(slide.options.length / 2) }}
+            >
+              {slide.options.map((option) => (
+                <li key={`${option.letter}-${option.label}`}>
+                  <strong>{option.letter}</strong>
+                  <span>{option.label}</span>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
       )}
 

@@ -136,7 +136,19 @@
       "type": "paragraph",
       "title": "Prijsvraag",
       "icon": "🐦",
-      "content": "**Welke vogel kan R2-D2 nadoen?**\n\n- **A. Merel**\n- **B. Roodborstje**\n- **C. Ekster**\n- **D. Spreeuw**\n- **E. Zanglijster**\n- **F. Kauw**\n- **G. Gaai**\n- **H. Koolmees**\n- **I. Boomklever**\n- **J. Winterkoning**\n- **K. Vink**\n- **L. Pimpelmees**\n\nIedereen schrijft tegelijk één letter op. **Meerdere mensen mogen dezelfde vogel kiezen.**",
+      "content": "**Welke vogel kan R2-D2 nadoen?**\n\nIedereen schrijft tegelijk één letter op. **Meerdere mensen mogen dezelfde vogel kiezen.**",
+      "options": [
+        { "letter": "N", "label": "Merel" },
+        { "letter": "L", "label": "Roodborstje" },
+        { "letter": "D", "label": "Ekster" },
+        { "letter": "E", "label": "Spreeuw" },
+        { "letter": "S", "label": "Zanglijster" },
+        { "letter": "I", "label": "Kauw" },
+        { "letter": "G", "label": "Mus" },
+        { "letter": "N", "label": "Koolmees" },
+        { "letter": "S", "label": "Vink" },
+        { "letter": "Y", "label": "Winterkoning" }
+      ],
       "slug": "prijsvraag-opties"
     },
     {
