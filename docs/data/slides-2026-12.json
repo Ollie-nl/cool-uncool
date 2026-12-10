@@ -123,6 +123,35 @@
       "title": "This 300€ jacket has one Massive problem",
       "icon": "🍷",
       "slug": "yura-zai-wine-jacket"
+    },
+    {
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/xjRj698SidM",
+      "title": "Prijsvraag",
+      "icon": "🔊",
+      "content": "Dit is R2-D2. Nederlandse onderzoekers ontdekten dat een vogel, die je hier gewoon in de tuin kunt zien rond vliegen, R2D2 verrassend goed kan nadoen.\n\n**Welke vogel zoeken we?**",
+      "slug": "prijsvraag-r2-d2"
+    },
+    {
+      "type": "paragraph",
+      "title": "Prijsvraag",
+      "icon": "🐦",
+      "content": "**Welke vogel hoor je hier R2-D2 nadoen?**\n\n- **A. Merel**\n- **B. Roodborstje**\n- **C. Ekster**\n- **D. Spreeuw**\n- **E. Zanglijster**\n- **F. Kauw**\n- **G. Gaai**\n- **H. Koolmees**\n- **I. Boomklever**\n- **J. Winterkoning**\n- **K. Vink**\n- **L. Pimpelmees**\n\nIedereen schrijft tegelijk één letter op. **Meerdere mensen mogen dezelfde vogel kiezen.**",
+      "slug": "prijsvraag-opties"
+    },
+    {
+      "type": "paragraph",
+      "title": "Prijsvraag",
+      "icon": "🏆",
+      "content": "**Beslissende vraag**\n\nJullie hebben de juiste vogel. Maar hoe krijgt de Spreeuw het voor elkaar?",
+      "slug": "prijsvraag-beslissende-vraag"
+    },
+    {
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/0Rwjlw_5P0g",
+      "title": "R2D2 and Starling Bird",
+      "icon": "🐦",
+      "slug": "prijsvraag-antwoord"
     }
   ]
 }

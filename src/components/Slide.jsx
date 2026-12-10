@@ -137,13 +137,16 @@ const Slide = ({ slide, isActive }) => {
 
       {/* YouTube */}
       {slide.type === 'youtube' && (
-        <div className="video-container">
+        <div
+          className={`video-container${slide.content ? ' video-with-content' : ''}`}
+        >
           {slide.title && (
             <h1>
               {slide.icon && <span className="slide-icon">{slide.icon}</span>}
               {slide.title}
             </h1>
           )}
+          {slide.content && <ReactMarkdown>{slide.content}</ReactMarkdown>}
           <iframe
             loading="lazy"
             ref={iframeRef}

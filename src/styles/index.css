@@ -117,6 +117,20 @@ body {
   border: none;
 }
 
+.video-with-content {
+  aspect-ratio: auto;
+}
+
+.video-with-content p {
+  width: 100%;
+}
+
+.video-with-content iframe {
+  aspect-ratio: 16 / 9;
+  height: auto;
+  max-height: 40vh;
+}
+
 /* ========== Typografie ========== */
 h2 {
   margin-bottom: 1rem;

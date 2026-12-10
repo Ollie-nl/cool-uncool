@@ -60,3 +60,22 @@ test('Embeds YouTube with looping and visible controls', () => {
   expect(url.searchParams.get('controls')).toBe('1');
   expect(iframe).toHaveAttribute('loading', 'lazy');
 });
+
+test('Shows a quiz question with its YouTube player', () => {
+  render(
+    <Slide
+      isActive
+      slide={{
+        type: 'youtube',
+        title: 'Prijsvraag',
+        url: 'https://www.youtube.com/embed/xjRj698SidM',
+        content: 'Dit is R2-D2. **Welke vogel zoeken we?**',
+      }}
+    />
+  );
+
+  expect(screen.getByText('Welke vogel zoeken we?').tagName).toBe('STRONG');
+  expect(new URL(screen.getByTitle('Prijsvraag').src).pathname).toBe(
+    '/embed/xjRj698SidM'
+  );
+});

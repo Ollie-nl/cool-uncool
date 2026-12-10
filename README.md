@@ -88,11 +88,13 @@ Maak bestanden in `public/data/` met de naam `slides-YYYY-MM.json`:
 | ----------- | ----------------- | --------------- |
 | `heading`   | `content`, `slug` | `icon`          |
 | `paragraph` | `content`, `slug` | `title`, `icon` |
-| `youtube`   | `url`, `slug`     | `title`, `icon` |
+| `youtube`   | `url`, `slug`     | `title`, `icon`, `content` |
 
 Gebruik unieke slugs binnen een maand en `start` voor de eerste slide. Afbeeldingen staan in `public/images/` en krijgen in Markdown een pad als `/images/voorbeeld.png`; de app voegt in productie zelf `/cool-uncool` toe. Externe afbeeldings-URL's blijven behouden.
 
 YouTube-video's worden via `youtube-nocookie.com` ingesloten met zichtbare bediening en automatisch herhalen. Embed-, watch-, shorts- en youtu.be-URL's worden herkend.
+
+Met `content` kun je Markdown-tekst boven de videospeler tonen, bijvoorbeeld een quizvraag of afspeelinstructie.
 
 ### Nieuwe maand toevoegen
 
