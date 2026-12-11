@@ -138,16 +138,16 @@
       "icon": "🐦",
       "content": "**Welke vogel kan R2-D2 nadoen?**\n\nIedereen schrijft tegelijk één letter op. **Meerdere mensen mogen dezelfde vogel kiezen.**",
       "options": [
-        { "letter": "N", "label": "Merel" },
-        { "letter": "L", "label": "Roodborstje" },
-        { "letter": "D", "label": "Ekster" },
-        { "letter": "E", "label": "Spreeuw" },
-        { "letter": "S", "label": "Zanglijster" },
-        { "letter": "I", "label": "Kauw" },
+        { "letter": "A", "label": "Merel" },
+        { "letter": "B", "label": "Roodborstje" },
+        { "letter": "C", "label": "Ekster" },
+        { "letter": "D", "label": "Spreeuw" },
+        { "letter": "E", "label": "Zanglijster" },
+        { "letter": "F", "label": "Kauw" },
         { "letter": "G", "label": "Mus" },
-        { "letter": "N", "label": "Koolmees" },
-        { "letter": "S", "label": "Vink" },
-        { "letter": "Y", "label": "Winterkoning" }
+        { "letter": "H", "label": "Koolmees" },
+        { "letter": "I", "label": "Vink" },
+        { "letter": "J", "label": "Winterkoning" }
       ],
       "slug": "prijsvraag-opties"
     },
